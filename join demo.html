@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Demo — AgroGuide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="logo.png" alt="AgroGuide logo showing a sprout over an open book" class="brand-logo">
+        <span>
+          AgroGuide
+          <span class="brand-sub">Your plain-language farm guide.</span>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+          <li><a class="nav-link" href="why-different.html">Why Different</a></li>
+          <li><a class="nav-link active" href="join-demo.html">Join Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="concept-pill">Demo Page Only</span>
+        <h1>Preview &amp; <span>Demo Feedback</span></h1>
+        <p>
+          This page shows a sample concept feedback form for the AgroGuide capstone project.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-banner" role="note">
+          DEMO ONLY — NOT CONNECTED TO ANY SERVER OR DATABASE. This form collects, sends, or stores nothing. Please do not enter real personal details or contact information.
+        </div>
+
+        <div class="form-box">
+          <h2 class="section-heading">Sample Concept Feedback Form (Demo Only)</h2>
+          <p class="section-lead">
+            Static HTML demo preview—submitting this form does not transmit or save any data anywhere.
+          </p>
+
+          <form action="#" method="get" onsubmit="return false;">
+            <div class="form-group">
+              <label for="sample-role">Sample Role (Use a nickname or leave default)</label>
+              <input id="sample-role" name="sample-role" type="text" placeholder="e.g., Demo Visitor">
+            </div>
+
+            <div class="form-group">
+              <label for="crop-interest">Main Crop Area of Interest</label>
+              <select id="crop-interest" name="crop-interest">
+                <option value="paddy">Paddy</option>
+                <option value="vegetables">Vegetables</option>
+                <option value="other">Other Crop</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="demo-note">Concept Note or Question (Demo only — not sent)</label>
+              <textarea id="demo-note" name="demo-note" rows="4" placeholder="Type a sample note for visual testing only..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Demo Button (Does Not Send Data)</button>
+            <p class="form-note">
+              Reminder: Student concept website. Nothing entered here is collected, stored, or emailed.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>AgroGuide</h3>
+          <p>Your plain-language farm guide. Built for clear, calm decisions before spraying or sowing.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="why-different.html">Why Different</a></li>
+            <li><a href="join-demo.html">Join Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Concept Info</h3>
+          <p>Coursework prototype only. No real orders, payments, or live agronomy advice are provided here.</p>
+        </div>
+      </div>
+      <p class="concept-disclaimer">
+        Student Concept Notice: AgroGuide is a student capstone concept created for coursework, not a live commercial business or licensed advisory service.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
